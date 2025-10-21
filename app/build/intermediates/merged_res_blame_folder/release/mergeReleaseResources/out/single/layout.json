@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/activity_students.xml",
+        "source": "com.attendance.app-main-57:/layout/activity_students.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/activity_register.xml",
+        "source": "com.attendance.app-main-57:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/activity_users.xml",
+        "source": "com.attendance.app-main-57:/layout/activity_users.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/item_user.xml",
+        "source": "com.attendance.app-main-57:/layout/item_user.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/item_student.xml",
+        "source": "com.attendance.app-main-57:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/dialog_add_student.xml",
+        "source": "com.attendance.app-main-57:/layout/dialog_add_student.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/activity_main.xml",
+        "source": "com.attendance.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/activity_attendance.xml",
+        "source": "com.attendance.app-main-57:/layout/activity_attendance.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/nav_header_main.xml",
+        "source": "com.attendance.app-main-57:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.attendance.app-mergeReleaseResources-55:/layout/activity_login.xml",
+        "source": "com.attendance.app-main-57:/layout/activity_login.xml"
+    }
+]

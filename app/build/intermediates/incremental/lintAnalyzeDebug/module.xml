@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/Users/sarotmoniodom/AttendanceAndroidApp/app"
+    name=":app"
+    type="APP"
+    maven="AttendanceApp:app:unspecified"
+    agpVersion="8.12.3"
+    buildFolder="build"
+    bootClassPath="/Users/sarotmoniodom/Library/Android/sdk/platforms/android-34/android.jar:/Users/sarotmoniodom/Library/Android/sdk/build-tools/35.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="debug"/>
+</lint-module>

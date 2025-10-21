@@ -1,0 +1,154 @@
+[
+    {
+        "merged": "com.attendance.app-debug-56:/menu_student_menu.xml.flat",
+        "source": "com.attendance.app-main-58:/menu/student_menu.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_person.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_add.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_activity_users.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/activity_users.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_rounded_background.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/rounded_background.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_item_student.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/item_student.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_activity_login.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_profile.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_logout.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_splash_background.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/splash_background.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_check_circle.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_nav_header_main.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/nav_header_main.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_lock.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_users.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_users.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_activity_attendance.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/activity_attendance.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/xml_backup_rules.xml.flat",
+        "source": "com.attendance.app-main-58:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_activity_main.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_gradient_background.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/gradient_background.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/xml_data_extraction_rules.xml.flat",
+        "source": "com.attendance.app-main-58:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_delete.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_circle_background.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/circle_background.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_badge.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_badge.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_attendance.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_attendance.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_dashboard.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_activity_students.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/activity_students.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_students.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_students.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_logo.png.flat",
+        "source": "com.attendance.app-main-58:/drawable/logo.png"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/menu_navigation_menu.xml.flat",
+        "source": "com.attendance.app-main-58:/menu/navigation_menu.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_email.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_phone.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_item_user.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/item_user.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_edit.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_person_add.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_more_vert.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_more_vert.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_dialog_add_student.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/dialog_add_student.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/layout_activity_register.xml.flat",
+        "source": "com.attendance.app-main-58:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.attendance.app-debug-56:/drawable_ic_search.xml.flat",
+        "source": "com.attendance.app-main-58:/drawable/ic_search.xml"
+    }
+]

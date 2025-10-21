@@ -1,0 +1,451 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:2:1-60:12
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:2:1-60:12
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:2:1-60:12
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:2:1-60:12
+MERGED from [androidx.databinding:databinding-adapters:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/074fc49c6cccb43eb66a679297a2ba57/transformed/databinding-adapters-8.12.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-ktx:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0ca115499cf28e00809f9e6609d31cfa/transformed/jetified-databinding-ktx-8.12.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-runtime:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5adc54089bd143c93be585a8f4278154/transformed/databinding-runtime-8.12.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0f726d6b8a2334dea1fbb882aa8b7706/transformed/jetified-viewbinding-8.12.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5014c855fa41a3069d258239c4e6cf89/transformed/jetified-preference-ktx-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e4980122bc2ed515e695e53d7c891e95/transformed/navigation-common-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ac6727c1be0cced624469a5adcd34bc5/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dfbd56ee9fa2b0fea029f60b088863b2/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/98d63d939cbc71b3f7efef63d66a1758/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/89882dcf8c27931da8a86aa031f82664/transformed/navigation-fragment-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/93ce524710e8b18c12127b0ef438fe33/transformed/navigation-fragment-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f1bca18bbfaf477bbc03ff6a6d143969/transformed/navigation-ui-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/1d92fea7c9e71e603cca9921dc375f76/transformed/navigation-ui-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.11.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5ee1d178fa331e54e0fe98dd7594a4b5/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e265b2bb1d79bdc9dfaa97356f9b904a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f2a2ac6608b4fd924c2d6e8ed96b86f6/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/70359c4381b576c01145635da0f210fb/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/2abc06dc6ceee39387b87e1794eec314/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f5281d7768cd4834a094bbc5b04c3577/transformed/jetified-glide-4.16.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/fa6c14be1eb0c17d6251be056c6c3cce/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/b5c7a7e1b202f819d883196f42d9ea1c/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/b313777e832596554740b8019ee9d1d1/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/48e3f8575c892e77b06fe5fc28bfa017/transformed/jetified-fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0166575d09358317f8a66d31a8c19624/transformed/jetified-activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dc5b443c50e8021f87b8087a5e21ffc3/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/54696ab3f41ef029078c0c744ce356e1/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/d3e51d7d8da63df176450cc346dc5f9d/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e7353d5a37293664b26e46eec3a58ea1/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64bfd875da7ffc0061a4facdb845f3ad/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/4aef3f46e9c048c05ead1bce96b91e23/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/3e4ee981ed9fb93e1a1d757304bcc7b7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/723e6ac9cacf15460d76f5eadabb4531/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/378ed2ba9ce1cc33d368e2af3efe7fa2/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dbef71904cc206cbabbf922d61337dd2/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64e1963f50197e76b46b93ace80c8bff/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/9f9343c98d1c4943a82492935b003a29/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/75f0aa1e0ca7d99899900ef734ecff65/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/cb2ad7fc1c2dcdc74b1c270f0ac138c3/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/6493de076e552f6bfb754ee26a8d516a/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/de34ff81d1c991180f9922a24a352bc6/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f30dcbd5dc216c311d9a628cae3966ca/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/c9777f3af4cda186010cd4fe6778ccea/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/29334775dee50eeb0f1b9ea9f8f2ba8b/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/a93f436ec3fc43aaac2a1aafe2992ed9/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e0bcd6c7b8c6c5f6aa466baf1a89e447/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/d895323040cfb9f3fc4739ba0653a2e6/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/2b57cb440083fee30c70ad76b414c39e/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e2308775b03444e2c4c5793224df34ba/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/7275a67425e4d7ddc712b14bf3fa7c25/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f69e6a12af59c2f4e559f4a0dc6cf77b/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/89cc2690f9807a7364834fe28ca3ac3d/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/959a688b96f4eb7609906dccd453649b/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/bee285cbd54c834cfee605f88dbb6ed6/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5fb78913d6f52fabee06ca4b74256d78/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/1fdcbf7d047f52c7099171fa9f9cc0f1/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/99b1aeac392763e751cb1c6791cd5002/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/36c278cd75732d7a3ce05985267dd653/transformed/jetified-gifdecoder-4.16.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64d3eca132e2fb53a7a9c07087ef203f/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e7d0672084460dac31a02dad9b0fbef9/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/84cca399359432703464594793b949c8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/39009e5423ff9e5171008827553001ae/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/82cbdf0e70b482f88c73252f843a2770/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/175ec20444d61b0403f852437c47f0ef/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/acf68443a6d43345fdd91cbd72852f80/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:6:22-76
+application
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:8:5-58:19
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:8:5-58:19
+MERGED from [com.google.android.material:material:1.11.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5ee1d178fa331e54e0fe98dd7594a4b5/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5ee1d178fa331e54e0fe98dd7594a4b5/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e265b2bb1d79bdc9dfaa97356f9b904a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e265b2bb1d79bdc9dfaa97356f9b904a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/84cca399359432703464594793b949c8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/84cca399359432703464594793b949c8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:14:9-41
+	android:fullBackupContent
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:12:9-54
+	android:roundIcon
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:15:9-43
+	tools:targetApi
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:19:9-29
+	android:icon
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:13:9-38
+	android:allowBackup
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:10:9-35
+	android:theme
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:17:9-51
+	android:dataExtractionRules
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:11:9-65
+	android:usesCleartextTraffic
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:18:9-44
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:9:9-46
+activity#com.attendance.app.ui.splash.SplashActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:21:9-29:20
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:23:13-36
+	android:theme
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:24:13-62
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:22:13-53
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:27:27-74
+activity#com.attendance.app.ui.auth.LoginActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:31:9-34:70
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:33:13-37
+	android:theme
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:34:13-67
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:32:13-50
+activity#com.attendance.app.ui.auth.RegisterActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:36:9-39:70
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:38:13-37
+	android:theme
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:39:13-67
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:37:13-53
+activity#com.attendance.app.ui.main.MainActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:41:9-44:58
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:43:13-37
+	android:theme
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:44:13-55
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:42:13-49
+activity#com.attendance.app.ui.students.StudentsActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:46:9-48:40
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:48:13-37
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:47:13-57
+activity#com.attendance.app.ui.attendance.AttendanceActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:50:9-52:40
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:52:13-37
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:51:13-61
+activity#com.attendance.app.ui.users.UsersActivity
+ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:54:9-56:40
+	android:exported
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:56:13-37
+	android:name
+		ADDED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml:55:13-51
+uses-sdk
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:databinding-adapters:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/074fc49c6cccb43eb66a679297a2ba57/transformed/databinding-adapters-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-adapters:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/074fc49c6cccb43eb66a679297a2ba57/transformed/databinding-adapters-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0ca115499cf28e00809f9e6609d31cfa/transformed/jetified-databinding-ktx-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0ca115499cf28e00809f9e6609d31cfa/transformed/jetified-databinding-ktx-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5adc54089bd143c93be585a8f4278154/transformed/databinding-runtime-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5adc54089bd143c93be585a8f4278154/transformed/databinding-runtime-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0f726d6b8a2334dea1fbb882aa8b7706/transformed/jetified-viewbinding-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0f726d6b8a2334dea1fbb882aa8b7706/transformed/jetified-viewbinding-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5014c855fa41a3069d258239c4e6cf89/transformed/jetified-preference-ktx-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5014c855fa41a3069d258239c4e6cf89/transformed/jetified-preference-ktx-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e4980122bc2ed515e695e53d7c891e95/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e4980122bc2ed515e695e53d7c891e95/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ac6727c1be0cced624469a5adcd34bc5/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ac6727c1be0cced624469a5adcd34bc5/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dfbd56ee9fa2b0fea029f60b088863b2/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dfbd56ee9fa2b0fea029f60b088863b2/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/98d63d939cbc71b3f7efef63d66a1758/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/98d63d939cbc71b3f7efef63d66a1758/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/89882dcf8c27931da8a86aa031f82664/transformed/navigation-fragment-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/89882dcf8c27931da8a86aa031f82664/transformed/navigation-fragment-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/93ce524710e8b18c12127b0ef438fe33/transformed/navigation-fragment-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/93ce524710e8b18c12127b0ef438fe33/transformed/navigation-fragment-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f1bca18bbfaf477bbc03ff6a6d143969/transformed/navigation-ui-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f1bca18bbfaf477bbc03ff6a6d143969/transformed/navigation-ui-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/1d92fea7c9e71e603cca9921dc375f76/transformed/navigation-ui-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/1d92fea7c9e71e603cca9921dc375f76/transformed/navigation-ui-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5ee1d178fa331e54e0fe98dd7594a4b5/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5ee1d178fa331e54e0fe98dd7594a4b5/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e265b2bb1d79bdc9dfaa97356f9b904a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e265b2bb1d79bdc9dfaa97356f9b904a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f2a2ac6608b4fd924c2d6e8ed96b86f6/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f2a2ac6608b4fd924c2d6e8ed96b86f6/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.preference:preference:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/70359c4381b576c01145635da0f210fb/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/70359c4381b576c01145635da0f210fb/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/2abc06dc6ceee39387b87e1794eec314/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/2abc06dc6ceee39387b87e1794eec314/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f5281d7768cd4834a094bbc5b04c3577/transformed/jetified-glide-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f5281d7768cd4834a094bbc5b04c3577/transformed/jetified-glide-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/fa6c14be1eb0c17d6251be056c6c3cce/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/fa6c14be1eb0c17d6251be056c6c3cce/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/b5c7a7e1b202f819d883196f42d9ea1c/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/b5c7a7e1b202f819d883196f42d9ea1c/transformed/jetified-viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/b313777e832596554740b8019ee9d1d1/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/b313777e832596554740b8019ee9d1d1/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/48e3f8575c892e77b06fe5fc28bfa017/transformed/jetified-fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/48e3f8575c892e77b06fe5fc28bfa017/transformed/jetified-fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0166575d09358317f8a66d31a8c19624/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/0166575d09358317f8a66d31a8c19624/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dc5b443c50e8021f87b8087a5e21ffc3/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dc5b443c50e8021f87b8087a5e21ffc3/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/54696ab3f41ef029078c0c744ce356e1/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/54696ab3f41ef029078c0c744ce356e1/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/d3e51d7d8da63df176450cc346dc5f9d/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/d3e51d7d8da63df176450cc346dc5f9d/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e7353d5a37293664b26e46eec3a58ea1/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e7353d5a37293664b26e46eec3a58ea1/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64bfd875da7ffc0061a4facdb845f3ad/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64bfd875da7ffc0061a4facdb845f3ad/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/4aef3f46e9c048c05ead1bce96b91e23/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/4aef3f46e9c048c05ead1bce96b91e23/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/3e4ee981ed9fb93e1a1d757304bcc7b7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/3e4ee981ed9fb93e1a1d757304bcc7b7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/723e6ac9cacf15460d76f5eadabb4531/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/723e6ac9cacf15460d76f5eadabb4531/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/378ed2ba9ce1cc33d368e2af3efe7fa2/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/378ed2ba9ce1cc33d368e2af3efe7fa2/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dbef71904cc206cbabbf922d61337dd2/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/dbef71904cc206cbabbf922d61337dd2/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64e1963f50197e76b46b93ace80c8bff/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64e1963f50197e76b46b93ace80c8bff/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/9f9343c98d1c4943a82492935b003a29/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/9f9343c98d1c4943a82492935b003a29/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/75f0aa1e0ca7d99899900ef734ecff65/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/75f0aa1e0ca7d99899900ef734ecff65/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/cb2ad7fc1c2dcdc74b1c270f0ac138c3/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/cb2ad7fc1c2dcdc74b1c270f0ac138c3/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/6493de076e552f6bfb754ee26a8d516a/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/6493de076e552f6bfb754ee26a8d516a/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/de34ff81d1c991180f9922a24a352bc6/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/de34ff81d1c991180f9922a24a352bc6/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f30dcbd5dc216c311d9a628cae3966ca/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f30dcbd5dc216c311d9a628cae3966ca/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/c9777f3af4cda186010cd4fe6778ccea/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/c9777f3af4cda186010cd4fe6778ccea/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/29334775dee50eeb0f1b9ea9f8f2ba8b/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/29334775dee50eeb0f1b9ea9f8f2ba8b/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/a93f436ec3fc43aaac2a1aafe2992ed9/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/a93f436ec3fc43aaac2a1aafe2992ed9/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e0bcd6c7b8c6c5f6aa466baf1a89e447/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e0bcd6c7b8c6c5f6aa466baf1a89e447/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/d895323040cfb9f3fc4739ba0653a2e6/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/d895323040cfb9f3fc4739ba0653a2e6/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/2b57cb440083fee30c70ad76b414c39e/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/2b57cb440083fee30c70ad76b414c39e/transformed/jetified-lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e2308775b03444e2c4c5793224df34ba/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e2308775b03444e2c4c5793224df34ba/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/7275a67425e4d7ddc712b14bf3fa7c25/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/7275a67425e4d7ddc712b14bf3fa7c25/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f69e6a12af59c2f4e559f4a0dc6cf77b/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/f69e6a12af59c2f4e559f4a0dc6cf77b/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/89cc2690f9807a7364834fe28ca3ac3d/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/89cc2690f9807a7364834fe28ca3ac3d/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/959a688b96f4eb7609906dccd453649b/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/959a688b96f4eb7609906dccd453649b/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/bee285cbd54c834cfee605f88dbb6ed6/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/bee285cbd54c834cfee605f88dbb6ed6/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5fb78913d6f52fabee06ca4b74256d78/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/5fb78913d6f52fabee06ca4b74256d78/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/1fdcbf7d047f52c7099171fa9f9cc0f1/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/1fdcbf7d047f52c7099171fa9f9cc0f1/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/99b1aeac392763e751cb1c6791cd5002/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/99b1aeac392763e751cb1c6791cd5002/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/36c278cd75732d7a3ce05985267dd653/transformed/jetified-gifdecoder-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/36c278cd75732d7a3ce05985267dd653/transformed/jetified-gifdecoder-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64d3eca132e2fb53a7a9c07087ef203f/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/64d3eca132e2fb53a7a9c07087ef203f/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e7d0672084460dac31a02dad9b0fbef9/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/e7d0672084460dac31a02dad9b0fbef9/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/84cca399359432703464594793b949c8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/84cca399359432703464594793b949c8/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/39009e5423ff9e5171008827553001ae/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/39009e5423ff9e5171008827553001ae/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/82cbdf0e70b482f88c73252f843a2770/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/82cbdf0e70b482f88c73252f843a2770/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/175ec20444d61b0403f852437c47f0ef/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/175ec20444d61b0403f852437c47f0ef/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/acf68443a6d43345fdd91cbd72852f80/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/acf68443a6d43345fdd91cbd72852f80/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/78069d05df2bc98110497ec09dea22cd/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/07b6debc27bd2a74317c1e8fd6d6f6f8/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/ed8b75d9af79dc92c61cf37452c403cd/transformed/jetified-window-1.0.0/AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.attendance.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.attendance.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/90a6f0b307f3266b5450ceed55426577/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/68518b3c328271a263132fc13a7a61e3/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/sarotmoniodom/.gradle/caches/9.0-milestone-1/transforms/296956c2653b7b2c1d01ce6c1a91673c/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

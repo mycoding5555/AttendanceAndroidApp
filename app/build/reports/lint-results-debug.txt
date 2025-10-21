@@ -1,0 +1,635 @@
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:14: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 34
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdkVersion specifies that it has been tested with,
+   various compatibility modes kick in. This ensures that your application
+   continues to work, but it may look out of place. For example, if the
+   targetSdkVersion is less than 14, your app may get an option button in the
+   UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/splash/SplashActivity.kt:12: Warning: The application should not provide its own launch screen [CustomSplashScreen]
+class SplashActivity : AppCompatActivity() {
+      ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "CustomSplashScreen":
+   Starting in Android 12 (API 31+), the application's Launch Screen is
+   provided by the system and the application should not create its own,
+   otherwise the user will see two splashscreens. Please check the
+   SplashScreen class to check how the Splash Screen can be controlled and
+   customized.
+
+   https://developer.android.com/guide/topics/ui/splash-screen
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:9: Warning: A newer version of compileSdkVersion than 34 is available: 36 [GradleDependency]
+    compileSdk = 34
+    ~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:56: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.17.0 [GradleDependency]
+    implementation("androidx.core:core-ktx:1.12.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:57: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.7.0 is available: 2.9.4 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:58: Warning: A newer version of androidx.activity:activity-ktx than 1.8.2 is available: 1.11.0 [GradleDependency]
+    implementation("androidx.activity:activity-ktx:1.8.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:59: Warning: A newer version of androidx.fragment:fragment-ktx than 1.6.2 is available: 1.8.9 [GradleDependency]
+    implementation("androidx.fragment:fragment-ktx:1.6.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:62: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation("androidx.appcompat:appcompat:1.6.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:63: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation("com.google.android.material:material:1.11.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:64: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:66: Warning: A newer version of androidx.recyclerview:recyclerview than 1.3.2 is available: 1.4.0 [GradleDependency]
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:70: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.6 is available: 2.9.5 [GradleDependency]
+    implementation("androidx.navigation:navigation-fragment-ktx:2.7.6")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:71: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.6 is available: 2.9.5 [GradleDependency]
+    implementation("androidx.navigation:navigation-ui-ktx:2.7.6")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:74: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.7.0 is available: 2.9.4 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:75: Warning: A newer version of androidx.lifecycle:lifecycle-livedata-ktx than 2.7.0 is available: 2.9.4 [GradleDependency]
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.7.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:93: Warning: A newer version of com.google.android.material:material than 1.11.0 is available: 1.13.0 [GradleDependency]
+    implementation("com.google.android.material:material:1.11.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:100: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation("androidx.test.ext:junit:1.1.5")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:101: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:78: Warning: A newer version of com.squareup.retrofit2:retrofit than 2.9.0 is available: 3.0.0 [NewerVersionAvailable]
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:79: Warning: A newer version of com.squareup.retrofit2:converter-gson than 2.9.0 is available: 3.0.0 [NewerVersionAvailable]
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:80: Warning: A newer version of com.squareup.okhttp3:okhttp than 4.12.0 is available: 5.2.1 [NewerVersionAvailable]
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:81: Warning: A newer version of com.squareup.okhttp3:logging-interceptor than 4.12.0 is available: 5.2.1 [NewerVersionAvailable]
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:84: Warning: A newer version of com.google.code.gson:gson than 2.10.1 is available: 2.13.2 [NewerVersionAvailable]
+    implementation("com.google.code.gson:gson:2.10.1")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:87: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.7.3 is available: 1.10.2 [NewerVersionAvailable]
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:90: Warning: A newer version of com.github.bumptech.glide:glide than 4.16.0 is available: 5.0.5 [NewerVersionAvailable]
+    implementation("com.github.bumptech.glide:glide:4.16.0")
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/build.gradle.kts:45: Warning: If you plan to use data binding in a Kotlin project, you should apply the kotlin-kapt plugin. [DataBindingWithoutKapt]
+        dataBinding = true
+        ~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DataBindingWithoutKapt":
+   Apps that use Kotlin and data binding should also apply the kotlin-kapt
+   plugin.
+
+   https://kotlinlang.org/docs/reference/kapt.html
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_attendance.xml:36: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+            android:tint="@color/text_secondary" />
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:130: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+                                    android:tint="@color/primary" />
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:175: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+                                    android:tint="@color/success" />
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:229: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+                                    android:tint="@color/secondary" />
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:274: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+                                    android:tint="@color/accent" />
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_register.xml:23: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+            android:tint="@color/white"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_students.xml:90: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+                android:tint="@color/text_secondary" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_users.xml:67: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+                android:tint="@color/text_secondary" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:27: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+            android:tint="@color/primary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:83: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+            android:tint="@color/text_secondary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:27: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+            android:tint="@color/primary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:103: Error: Must use app:tint instead of android:tint [UseAppTint from androidx.appcompat]
+            android:tint="@color/text_secondary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseAppTint":
+   ImageView or ImageButton uses android:tint instead of app:tint
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.appcompat
+   Feedback: https://issuetracker.google.com/issues/new?component=460343
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:323: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                            android:drawableStart="@drawable/ic_check_circle"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:325: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+                            android:drawableTint="@color/success"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:340: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+                            android:drawableStart="@drawable/ic_person_add"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:342: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+                            android:drawableTint="@color/primary"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:52: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableStart="@drawable/ic_badge"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:54: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTint="@color/text_secondary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:67: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableStart="@drawable/ic_email"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:69: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTint="@color/text_secondary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:52: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableStart="@drawable/ic_person"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:54: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTint="@color/text_secondary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:68: Warning: Use app:drawableStartCompat instead of android:drawableStart [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableStart="@drawable/ic_email"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:70: Warning: Use app:drawableTint instead of android:drawableTint [UseCompatTextViewDrawableXml from androidx.appcompat]
+            android:drawableTint="@color/text_secondary"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompatTextViewDrawableXml":
+   TextView uses android: compound drawable attributes instead of app: ones
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.appcompat
+   Feedback: https://issuetracker.google.com/issues/new?component=460343
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_students.xml:73: Warning: This tag and its children can be replaced by one <TextView/> and a compound drawable [UseCompoundDrawables]
+        <LinearLayout
+         ~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_users.xml:50: Warning: This tag and its children can be replaced by one <TextView/> and a compound drawable [UseCompoundDrawables]
+        <LinearLayout
+         ~~~~~~~~~~~~
+
+   Explanation for issues of type "UseCompoundDrawables":
+   A LinearLayout which contains an ImageView and a TextView can be more
+   efficiently handled as a compound drawable (a single TextView, using the
+   drawableTop, drawableLeft, drawableRight and/or drawableBottom attributes
+   to draw one or more images adjacent to the text).
+
+   If the two widgets are offset from each other with margins, this can be
+   replaced with a drawablePadding attribute.
+
+   There's a lint quickfix to perform this conversion in the Eclipse plugin.
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:12: Warning: The resource R.color.secondary_light appears to be unused [UnusedResources]
+    <color name="secondary_light">#FFF3C4</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:17: Warning: The resource R.color.card_background appears to be unused [UnusedResources]
+    <color name="card_background">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:22: Warning: The resource R.color.text_hint appears to be unused [UnusedResources]
+    <color name="text_hint">#BDBDBD</color>
+           ~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:23: Warning: The resource R.color.text_white appears to be unused [UnusedResources]
+    <color name="text_white">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:27: Warning: The resource R.color.warning appears to be unused [UnusedResources]
+    <color name="warning">#FF9800</color>
+           ~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:29: Warning: The resource R.color.info appears to be unused [UnusedResources]
+    <color name="info">#2196F3</color>
+           ~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:32: Warning: The resource R.color.present appears to be unused [UnusedResources]
+    <color name="present">#4CAF50</color>
+           ~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:33: Warning: The resource R.color.absent appears to be unused [UnusedResources]
+    <color name="absent">#F44336</color>
+           ~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:34: Warning: The resource R.color.late appears to be unused [UnusedResources]
+    <color name="late">#FF9800</color>
+           ~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:37: Warning: The resource R.color.material_blue_grey_800 appears to be unused [UnusedResources]
+    <color name="material_blue_grey_800">#37474F</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:38: Warning: The resource R.color.material_blue_grey_900 appears to be unused [UnusedResources]
+    <color name="material_blue_grey_900">#263238</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:39: Warning: The resource R.color.material_deep_teal_500 appears to be unused [UnusedResources]
+    <color name="material_deep_teal_500">#009688</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:43: Warning: The resource R.color.black appears to be unused [UnusedResources]
+    <color name="black">#000000</color>
+           ~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:44: Warning: The resource R.color.transparent appears to be unused [UnusedResources]
+    <color name="transparent">#00000000</color>
+           ~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:45: Warning: The resource R.color.gray appears to be unused [UnusedResources]
+    <color name="gray">#808080</color>
+           ~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/colors.xml:47: Warning: The resource R.color.dark_gray appears to be unused [UnusedResources]
+    <color name="dark_gray">#424242</color>
+           ~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:15: Warning: The resource R.string.register appears to be unused [UnusedResources]
+    <string name="register">Register</string>
+            ~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:37: Warning: The resource R.string.mark_attendance appears to be unused [UnusedResources]
+    <string name="mark_attendance">Mark Attendance</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:38: Warning: The resource R.string.present appears to be unused [UnusedResources]
+    <string name="present">Present</string>
+            ~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:39: Warning: The resource R.string.absent appears to be unused [UnusedResources]
+    <string name="absent">Absent</string>
+            ~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:40: Warning: The resource R.string.late appears to be unused [UnusedResources]
+    <string name="late">Late</string>
+            ~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:41: Warning: The resource R.string.select_date appears to be unused [UnusedResources]
+    <string name="select_date">Select Date</string>
+            ~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:42: Warning: The resource R.string.session appears to be unused [UnusedResources]
+    <string name="session">Session</string>
+            ~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:45: Warning: The resource R.string.save appears to be unused [UnusedResources]
+    <string name="save">Save</string>
+            ~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:46: Warning: The resource R.string.cancel appears to be unused [UnusedResources]
+    <string name="cancel">Cancel</string>
+            ~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:47: Warning: The resource R.string.delete appears to be unused [UnusedResources]
+    <string name="delete">Delete</string>
+            ~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:48: Warning: The resource R.string.edit appears to be unused [UnusedResources]
+    <string name="edit">Edit</string>
+            ~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:49: Warning: The resource R.string.loading appears to be unused [UnusedResources]
+    <string name="loading">Loading...</string>
+            ~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:50: Warning: The resource R.string.error_occurred appears to be unused [UnusedResources]
+    <string name="error_occurred">An error occurred</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:51: Warning: The resource R.string.no_internet appears to be unused [UnusedResources]
+    <string name="no_internet">No internet connection</string>
+            ~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:52: Warning: The resource R.string.try_again appears to be unused [UnusedResources]
+    <string name="try_again">Try Again</string>
+            ~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:53: Warning: The resource R.string.success appears to be unused [UnusedResources]
+    <string name="success">Success</string>
+            ~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/themes.xml:56: Warning: The resource R.style.SecondaryButton appears to be unused [UnusedResources]
+    <style name="SecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+           ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:33: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="search_students">Search students...</string>
+                                   ~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/values/strings.xml:49: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="loading">Loading...</string>
+                           ~~~~~~~~~~
+
+   Explanation for issues of type "TypographyEllipsis":
+   You can replace the string "..." with a dedicated ellipsis character,
+   ellipsis character (u2026, &#8230;). This can help make the text more
+   readable.
+
+   https://en.wikipedia.org/wiki/Ellipsis
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/drawable/logo.png: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+
+   Explanation for issues of type "IconLauncherShape":
+   According to the Android Design Guide
+   (https://d.android.com/r/studio-ui/designer/material/iconography) your
+   launcher icons should "use a distinct silhouette", a "three-dimensional,
+   front view, with a slight perspective as if viewed from above, so that
+   users perceive some depth."
+
+   The unique silhouette implies that your launcher icon should not be a
+   filled square.
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/drawable/logo.png: Warning: Found bitmap drawable res/drawable/logo.png in densityless folder [IconLocation]
+
+   Explanation for issues of type "IconLocation":
+   The res/drawable folder is intended for density-independent graphics such
+   as shapes defined in XML. For bitmaps, move it to drawable-mdpi and
+   consider providing higher and lower resolution versions in drawable-ldpi,
+   drawable-hdpi and drawable-xhdpi. If the icon really is density independent
+   (for example a solid color) you can place it in drawable-nodpi.
+
+   https://developer.android.com/guide/practices/screens_support.html
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/utils/AuthTokenManager.kt:21: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+        prefs.edit().putString(TOKEN_KEY, token).apply()
+        ~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/utils/AuthTokenManager.kt:29: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+        prefs.edit()
+        ~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/utils/AuthTokenManager.kt:58: Warning: Use the KTX extension function SharedPreferences.edit instead? [UseKtx]
+        prefs.edit().clear().apply()
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "UseKtx":
+   The Android KTX libraries decorates the Android platform SDK as well as
+   various libraries with more convenient extension functions available from
+   Kotlin, allowing you to use default parameters, named parameters, and
+   more.
+
+   Available options:
+
+   **remove-defaults** (default is true):
+   Whether to skip arguments that match the defaults provided by the extension.
+
+   Extensions often provide default values for some of the parameters. For example:
+   ```kotlin
+   fun Path.readLines(charset: Charset = Charsets.UTF_8): List<String> { return Files.readAllLines(this, charset) }
+   ```
+   This lint check will by default automatically omit parameters that match the default, so if your code was calling
+
+   ```kotlin
+   Files.readAllLines(file, Charset.UTF_8)
+   ```
+   lint would replace this with
+   ```kotlin
+   file.readLines()
+   ```
+   rather than
+
+   ```kotlin
+   file.readLines(Charset.UTF_8
+   ```
+   You can turn this behavior off using this option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="remove-defaults" value="true" />
+       </issue>
+   </lint>
+   ```
+
+   **require-present** (default is true):
+   Whether to only offer extensions already available.
+
+   This option lets you only have lint suggest extension replacements if those extensions are already available on the class path (in other words, you're already depending on the library containing the extension method.)
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UseKtx">
+           <option name="require-present" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_attendance.xml:31: Warning: Missing contentDescription attribute on image [ContentDescription]
+        <ImageView
+         ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:126: Warning: Missing contentDescription attribute on image [ContentDescription]
+                                <ImageView
+                                 ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:171: Warning: Missing contentDescription attribute on image [ContentDescription]
+                                <ImageView
+                                 ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:225: Warning: Missing contentDescription attribute on image [ContentDescription]
+                                <ImageView
+                                 ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:270: Warning: Missing contentDescription attribute on image [ContentDescription]
+                                <ImageView
+                                 ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_students.xml:85: Warning: Missing contentDescription attribute on image [ContentDescription]
+            <ImageView
+             ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_users.xml:62: Warning: Missing contentDescription attribute on image [ContentDescription]
+            <ImageView
+             ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:20: Warning: Missing contentDescription attribute on image [ContentDescription]
+        <ImageView
+         ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:20: Warning: Missing contentDescription attribute on image [ContentDescription]
+        <ImageView
+         ~~~~~~~~~
+
+   Explanation for issues of type "ContentDescription":
+   Non-textual widgets like ImageViews and ImageButtons should use the
+   contentDescription attribute to specify a textual description of the widget
+   such that screen readers and other accessibility tools can adequately
+   describe the user interface.
+
+   Note that elements in application screens that are purely decorative and do
+   not provide any content or enable a user action should not have
+   accessibility content descriptions. In this case, set their descriptions to
+   @null. If your app's minSdkVersion is 16 or higher, you can instead set
+   these graphical elements' android:importantForAccessibility attributes to
+   no.
+
+   Note that for text fields, you should not set both the hint and the
+   contentDescription attributes since the hint will never be shown. Just set
+   the hint.
+
+   https://developer.android.com/guide/topics/ui/accessibility/apps#special-cases
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/main/MainActivity.kt:97: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    binding.tvStudentCount.text = "${students.size} students"
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/main/MainActivity.kt:97: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    binding.tvStudentCount.text = "${students.size} students"
+                                                                   ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/main/MainActivity.kt:100: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    binding.tvStudentCount.text = "- students"
+                                                   ~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/main/MainActivity.kt:107: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                    binding.tvTeacherCount.text = "${teachers.size} teachers"
+                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/main/MainActivity.kt:107: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    binding.tvTeacherCount.text = "${teachers.size} teachers"
+                                                                   ~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/main/MainActivity.kt:110: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                    binding.tvTeacherCount.text = "- teachers"
+                                                   ~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/java/com/attendance/app/ui/users/UsersAdapter.kt:39: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                tvUsername.text = "@${teacher.username}"
+                                  ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_attendance.xml:44: Warning: Hardcoded string "Attendance Tracking", should use @string resource [HardcodedText]
+            android:text="Attendance Tracking"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_attendance.xml:53: Warning: Hardcoded string "Feature coming soon!nMark attendance and track student participation.", should use @string resource [HardcodedText]
+            android:text="Feature coming soon!\nMark attendance and track student participation."
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:61: Warning: Hardcoded string "Welcome Back!", should use @string resource [HardcodedText]
+                            android:text="Welcome Back!"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:79: Warning: Hardcoded string "Manage your students and track attendance", should use @string resource [HardcodedText]
+                            android:text="Manage your students and track attendance"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:93: Warning: Hardcoded string "Quick Actions", should use @string resource [HardcodedText]
+                    android:text="Quick Actions" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:190: Warning: Hardcoded string "Mark today's attendance", should use @string resource [HardcodedText]
+                                    android:text="Mark today's attendance" />
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:289: Warning: Hardcoded string "View your profile", should use @string resource [HardcodedText]
+                                    android:text="View your profile" />
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:306: Warning: Hardcoded string "Recent Activity", should use @string resource [HardcodedText]
+                    android:text="Recent Activity" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:327: Warning: Hardcoded string "Attendance marked for Mathematics - Session 1", should use @string resource [HardcodedText]
+                            android:text="Attendance marked for Mathematics - Session 1"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_main.xml:344: Warning: Hardcoded string "New student Alice Johnson added", should use @string resource [HardcodedText]
+                            android:text="New student Alice Johnson added"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_register.xml:21: Warning: Hardcoded string "Back", should use @string resource [HardcodedText]
+            android:contentDescription="Back"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/activity_users.xml:74: Warning: Hardcoded string "No teachers found", should use @string resource [HardcodedText]
+                android:text="No teachers found"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_student.xml:81: Warning: Hardcoded string "More options", should use @string resource [HardcodedText]
+            android:contentDescription="More options"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/item_user.xml:101: Warning: Hardcoded string "More options", should use @string resource [HardcodedText]
+            android:contentDescription="More options"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/nav_header_main.xml:17: Warning: Hardcoded string "User Avatar", should use @string resource [HardcodedText]
+        android:contentDescription="User Avatar"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/nav_header_main.xml:25: Warning: Hardcoded string "John Doe", should use @string resource [HardcodedText]
+        android:text="John Doe"
+        ~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/layout/nav_header_main.xml:35: Warning: Hardcoded string "john.doe@school.com", should use @string resource [HardcodedText]
+        android:text="john.doe@school.com"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/menu/navigation_menu.xml:33: Warning: Hardcoded string "Account", should use @string resource [HardcodedText]
+    <item android:title="Account">
+          ~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/menu/student_menu.xml:7: Warning: Hardcoded string "Edit", should use @string resource [HardcodedText]
+        android:title="Edit" />
+        ~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/menu/student_menu.xml:12: Warning: Hardcoded string "View Attendance", should use @string resource [HardcodedText]
+        android:title="View Attendance" />
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sarotmoniodom/AttendanceAndroidApp/app/src/main/res/menu/student_menu.xml:17: Warning: Hardcoded string "Delete", should use @string resource [HardcodedText]
+        android:title="Delete" />
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+12 errors, 117 warnings
